@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="ru"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="dark light"><meta name="referrer" content="no-referrer">
+<title>Про100Без · Мониторинг инцидентов ИБ</title>
+<link rel="icon" href="brand.svg"><link rel="stylesheet" href="style.css">
+<script src="map.js" defer></script><script src="main.js" defer></script>
+</head><body>
+<header><div class="wrap top">
+<a class="brand" href="#overview" aria-label="Про100Без, на главную"><img src="brand.svg" alt="" width="38" height="42">Про<b>100</b>Без</a>
+<nav aria-label="Основное меню">
+<a href="#overview" data-icon="grid">Обзор</a><a href="#registry" data-icon="list">Реестр</a><a href="#analytics" data-icon="stats">Аналитика</a><a href="#about" data-icon="info">О проекте</a>
+</nav>
+<div class="tools"><button id="theme" class="icon" aria-label="Сменить тему"></button><a class="telegram" href="https://t.me/Pro100Bez" target="_blank" rel="noopener noreferrer" data-icon="send" aria-label="Канал Про100Без в Telegram"><span>Telegram</span></a></div>
+</div></header>
+<main class="wrap">
+<div class="pagehead">
+<div><h1 id="pageTitle">Мониторинг инцидентов ИБ</h1><div class="asof"><i></i>Загрузка данных…</div></div>
+<div class="actions">
+<label class="action select" id="dateWrap"><span data-icon="calendar" id="dateText">Весь период</span><i data-icon="down"></i><select aria-label="Период" id="period">
+<option value="all">Весь период</option><option value="7">За 7 дней</option><option value="30">За 30 дней</option><option value="90">За 90 дней</option><option value="own">Указать даты</option></select></label>
+<button class="action" id="filter" data-icon="sliders">Фильтры</button>
+<button class="action" id="export" data-icon="download" title="Скачать выборку в CSV" aria-label="Скачать выборку в CSV"></button>
+</div></div>
+<div id="active"></div>
+<div id="content" aria-live="polite"><div class="panel blank">Загрузка журнала…</div></div>
+</main><footer class="wrap"><span>© 2026 Про100Без</span><a href="#about">Методика и источники</a></footer>
+<dialog id="modal" aria-labelledby="modalHeading"></dialog>
+<div id="tip" hidden></div><div id="toast" role="status" hidden></div>
+</body></html>
