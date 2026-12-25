@@ -4,6 +4,13 @@
 <meta name="color-scheme" content="dark light"><meta name="referrer" content="no-referrer">
 <title>Про100Без · Мониторинг инцидентов ИБ</title>
 <link rel="icon" href="brand.svg"><link rel="stylesheet" href="style.css">
+<style>
+.disclaimer{margin-top:var(--gap);padding:18px var(--pad);color:var(--soft);font-size:14px;line-height:1.55}
+.disclaimer h2{color:var(--ink);font-size:16px;gap:8px;margin-bottom:8px}
+.disclaimer .ic{color:var(--a)}
+.disclaimer strong{color:var(--ink);font-weight:600}
+.disclaimer p+p{margin-top:6px}
+</style>
 <script src="map.js" defer></script><script src="main.js" defer></script>
 </head><body>
 <header><div class="wrap top">
@@ -24,6 +31,11 @@
 </div></div>
 <div id="active"></div>
 <div id="content" aria-live="polite"><div class="panel blank">Загрузка журнала…</div></div>
+<aside class="disclaimer panel" aria-labelledby="disclaimer-title">
+  <h2 id="disclaimer-title" data-icon="info">Дисклеймер</h2>
+  <p><strong>Сайт работает в тестовом режиме.</strong> Получение информации об инцидентах осуществляется из общедоступных источников информации. Обработка информации осуществляется в автоматическом режиме с использованием ИИ. Возможны ошибки.</p>
+  <p>Использование материалов сайта допускается в любых некоммерческих целях</p>
+</aside>
 </main><footer class="wrap"><span>© 2026 Про100Без</span><a href="#about">Методика и источники</a></footer>
 <dialog id="modal" aria-labelledby="modalHeading"></dialog>
 <div id="tip" hidden></div><div id="toast" role="status" hidden></div>
